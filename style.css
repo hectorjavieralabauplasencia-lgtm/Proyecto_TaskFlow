@@ -1,79 +1,191 @@
-/* Quitamos los márgenes por defecto del navegador */
 body {
   margin: 0;
   font-family: Arial, sans-serif;
   background-color: #f4f5f7;
 }
 
-/* 1. LA CABECERA PRINCIPAL */
+
 .cabecera {
   background-color: white;
-  padding: 15px 30px; /* Espacio interior (arriba/abajo e izquierda/derecha) */
-  border-bottom: 1px solid #e0e0e0; /* Línea gris fina abajo */
+  padding: 15px 30px; 
+  border-bottom: 1px solid #e0e0e0; 
   
-  /* Flexbox pone un elemento a la izquierda y otro a la derecha */
+  
   display: flex;
   justify-content: space-between;
   align-items: center;
 }
 
-/* 2. EL BUSCADOR */
+
 .buscador {
   background-color: #f4f5f7;
   border: 1px solid #dcdcdc;
-  border-radius: 25px; /* Bordes redondos */
+  border-radius: 25px; 
   padding: 8px 15px;
-  width: 300px; /* Ancho de la barra */
+  width: 300px; 
   
   display: flex;
   align-items: center;
-  gap: 10px; /* Separación entre la lupa y el texto */
+  gap: 10px; 
 }
 
 .buscador input {
-  border: none; /* Quitamos el borde feo del input */
-  background: transparent; /* Fondo transparente */
-  outline: none; /* Quitamos el borde azul al hacer clic */
+  border: none; 
+  background: transparent; 
+  outline: none; 
   width: 100%;
   font-size: 14px;
 }
 
-/* 3. ZONA DERECHA (Campana y Círculo JD) */
+
 .usuario-info {
   display: flex;
   align-items: center;
-  gap: 20px; /* Espacio entre la campana y el círculo */
+  gap: 20px;
 }
 
-/* La campana y su punto rojo */
 .notificacion {
-  position: relative; /* Necesario para poder mover el punto rojo encima */
+  position: relative; 
   font-size: 20px;
   cursor: pointer;
 }
 
 .punto-rojo {
-  position: absolute; /* Lo colocamos libremente sobre la campana */
+  position: absolute; 
   top: 0;
   right: 0;
   width: 9px;
   height: 9px;
   background-color: red;
-  border-radius: 50%; /* Lo hace un círculo perfecto */
+  border-radius: 50%; 
   border: 2px solid white;
 }
 
-/* El círculo morado con las letras JD */
 .avatar {
   background-color: #6b4ce6;
   color: white;
   font-weight: bold;
   width: 40px;
   height: 40px;
-  border-radius: 50%; /* Lo hace un círculo perfecto */
+  border-radius: 50%; 
   
-  /* Estas 3 líneas centran las letras "JD" justo en medio */
+  
   display: flex;
   justify-content: center;
   align-items: center;
+}
+
+.columna {
+  background-color: #eef3fc;
+  padding: 15px;
+  border-radius: 12px;
+  width: 300px;
+  
+  
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+
+.tarjeta {
+  background-color: white;
+  border-radius: 10px;
+  padding: 14px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.04); 
+}
+
+
+.fila-superior {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.titulo-grupo {
+  display: flex;
+  align-items: center;
+  gap: 10px; 
+}
+
+.titulo-tarea {
+  margin: 0;
+  font-size: 14px;
+  font-weight: bold;
+  color: #2d3748;
+}
+
+.menu-puntos {
+  color: #a0aec0;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+
+.circulo-check {
+  width: 18px;
+  height: 18px;
+  border: 2px solid #cbd5e0;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 12px;
+  flex-shrink: 0; 
+}
+
+
+.circulo-check.completado {
+  background-color: #48bb78;
+  border-color: #48bb78;
+  color: white;
+}
+
+
+.fila-inferior {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding-left: 30px; 
+}
+
+.fecha {
+  font-size: 12px;
+  color: #718096;
+}
+
+
+.etiqueta {
+  font-size: 11px;
+  font-weight: bold;
+  padding: 3px 10px;
+  border-radius: 12px;
+}
+
+
+.etiqueta.azul {
+  background-color: #dbeafe;
+  color: #2563eb;
+}
+
+.etiqueta.morada {
+  background-color: #ede9fe;
+  color: #7c3aed;
+}
+
+.etiqueta.naranja {
+  background-color: #fef3c7;
+  color: #d97706;
+}
+
+.etiqueta.roja {
+  background-color: #fee2e2;
+  color: #dc2626;
+}
+
+.etiqueta.verde {
+  background-color: #dcfce7;
+  color: #16a34a;
 }
