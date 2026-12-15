@@ -194,3 +194,69 @@ body {
 .etiqueta.naranja { background-color: #fef3c7; color: #d97706; }
 .etiqueta.roja { background-color: #fee2e2; color: #dc2626; }
 .etiqueta.verde { background-color: #dcfce7; color: #16a34a; }
+
+.sidebar {
+  width: 240px;
+  background: linear-gradient(180deg, #6b4ce6 0%, #4e34b6 100%);
+  color: white;
+  padding: 25px 18px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  flex-shrink: 0;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 35px;
+  padding-left: 10px;
+}
+
+.logo-icono {
+  background-color: rgba(255, 255, 255, 0.2);
+  padding: 6px 10px;
+  border-radius: 8px;
+  font-size: 18px;
+}
+
+.menu {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.menu-item {
+  color: rgba(255, 255, 255, 0.8);
+  text-decoration: none;
+  padding: 12px 15px;
+  border-radius: 10px;
+  font-size: 15px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.menu-item:hover,
+.menu-item.activo {
+  background-color: rgba(255, 255, 255, 0.18);
+  color: white;
+  font-weight: bold;
+}
+
+.sidebar-footer {
+  text-align: center;
+  padding: 15px;
+}
+
+.cohete {
+  font-size: 50px;
+  margin-bottom: 12px;
+}
+
+.sidebar-footer p {
+  font-size: 14px;
+  line-height: 1.4;
+  color: rgba(255, 255, 255, 0.9);
+}
