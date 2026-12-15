@@ -3,78 +3,190 @@
 <head>
   <meta charset="UTF-8">
   <title>Cabecera TaskFlow</title>
-  <!-- Conectamos el archivo CSS -->
+
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <!-- Barra superior blanca -->
+
   <header class="cabecera">
-    
-    <!-- Caja del buscador (Izquierda) -->
+
+
     <div class="buscador">
       <span>🔍</span>
       <input type="text" placeholder="Buscar tareas...">
     </div>
 
-    <!-- Caja del usuario (Derecha) -->
+
     <div class="usuario-info">
       <div class="notificacion">
         🔔
         <span class="punto-rojo"></span>
       </div>
-      
+
       <div class="avatar">JD</div>
     </div>
 
   </header>
-  <div class="columna">
-    
-    <!-- TARJETA 1: Pendiente -->
-    <div class="tarjeta">
-      <div class="fila-superior">
-        <div class="titulo-grupo">
-          <span class="circulo-check"></span>
-          <p class="titulo-tarea">Diseñar la nueva interfaz</p>
-        </div>
-        <span class="menu-puntos">⋮</span>
-      </div>
+  <main class="contenido">
 
-      <div class="fila-inferior">
-        <span class="fecha">📅 Vie, 20 Mar</span>
-        <span class="etiqueta azul">Draftos</span>
-      </div>
-    </div>
 
-    <!-- TARJETA 2: Otra pendiente con etiqueta morada -->
-    <div class="tarjeta">
-      <div class="fila-superior">
-        <div class="titulo-grupo">
-          <span class="circulo-check"></span>
-          <p class="titulo-tarea">Implementar modo oscuro</p>
-        </div>
-      </div>
+        <section class="panel-central">
 
-      <div class="fila-inferior">
-        <span class="fecha">📅 Lun, 23 Mar</span>
-        <span class="etiqueta morada">Explomae</span>
-      </div>
-    </div>
 
-    <!-- TARJETA 3: Completada -->
-    <div class="tarjeta">
-      <div class="fila-superior">
-        <div class="titulo-grupo">
-          <span class="circulo-check completado">✓</span>
-          <p class="titulo-tarea">Crear base de datos</p>
-        </div>
-      </div>
+          <div class="banner">
+            <div class="banner-texto">
+              <span class="mano">👋</span>
+              <div>
+                <h1>¡Hola, equipo!</h1>
+                <p>Gestiona tus tareas de forma fácil y visual</p>
+              </div>
+            </div>
+            <span class="avion">✈️</span>
+          </div>
 
-      <div class="fila-inferior">
-        <span class="fecha">📅 Mié, 18 Mar</span>
-      </div>
-    </div>
 
-  </div>
+          <div class="caja-nueva-tarea">
+            <h3><span>+</span> Añadir nueva tarea</h3>
+            <div class="formulario-tarea">
+              <input type="text" placeholder="Escribe una nueva tarea..." class="input-tarea">
+              <select class="select-opcion">
+                <option>📅 Sin fecha</option>
+                <option>Hoy</option>
+                <option>Mañana</option>
+              </select>
+              <select class="select-opcion">
+                <option>🏷️ Sin categoría</option>
+                <option>Diseño</option>
+                <option>Backend</option>
+                <option>Frontend</option>
+              </select>
+              <button class="btn-anadir">+ Añadir</button>
+            </div>
+          </div>
+
+
+          <div class="tablero">
+
+
+            <div class="columna col-azul">
+              <div class="columna-titulo">
+                <div class="titulo-izq">
+                  <span class="punto azul-fuerte"></span>
+                  <h4>Por hacer</h4>
+                </div>
+                <span class="contador contador-azul">2</span>
+              </div>
+
+
+              <div class="tarjeta">
+                <div class="fila-superior">
+                  <div class="titulo-grupo">
+                    <span class="circulo-check"></span>
+                    <p class="titulo-tarea">Diseñar la nueva interfaz</p>
+                  </div>
+                  <span class="menu-puntos">⋮</span>
+                </div>
+                <div class="fila-inferior">
+                  <span class="fecha">📅 Vie, 20 Mar</span>
+                  <span class="etiqueta azul">Draftos</span>
+                </div>
+              </div>
+
+
+              <div class="tarjeta">
+                <div class="fila-superior">
+                  <div class="titulo-grupo">
+                    <span class="circulo-check"></span>
+                    <p class="titulo-tarea">Implementar modo oscuro</p>
+                  </div>
+                </div>
+                <div class="fila-inferior">
+                  <span class="fecha">📅 Lun, 23 Mar</span>
+                  <span class="etiqueta morada">Explomae</span>
+                </div>
+              </div>
+
+
+              <div class="tarjeta">
+                <div class="fila-superior">
+                  <div class="titulo-grupo">
+                    <span class="circulo-check"></span>
+                    <p class="titulo-tarea">Revisar documentación</p>
+                  </div>
+                </div>
+                <div class="fila-inferior">
+                  <span class="fecha">📅 Mié, 25 Mar</span>
+                  <span class="etiqueta verde">Drafe</span>
+                </div>
+              </div>
+            </div>
+
+
+            <div class="columna col-amarilla">
+              <div class="columna-titulo">
+                <div class="titulo-izq">
+                  <span class="punto amarillo-fuerte"></span>
+                  <h4>En proceso</h4>
+                </div>
+                <span class="contador contador-amarillo">3</span>
+              </div>
+
+
+              <div class="tarjeta">
+                <div class="fila-superior">
+                  <div class="titulo-grupo">
+                    <span class="circulo-check"></span>
+                    <p class="titulo-tarea">Optimizar rendimiento</p>
+                  </div>
+                </div>
+                <div class="fila-inferior">
+                  <span class="fecha">📅 Jue, 26 Mar</span>
+                  <span class="etiqueta naranja">Mediumo</span>
+                </div>
+              </div>
+
+
+              <div class="tarjeta">
+                <div class="fila-superior">
+                  <div class="titulo-grupo">
+                    <span class="circulo-check"></span>
+                    <p class="titulo-tarea">Corregir errores del login</p>
+                  </div>
+                  <span class="menu-puntos">⋮</span>
+                </div>
+                <div class="fila-inferior">
+                  <span class="fecha">📅 Sáb, 28 Mar</span>
+                  <span class="etiqueta roja">High</span>
+                </div>
+              </div>
+            </div>
+
+
+            <div class="columna col-verde">
+              <div class="columna-titulo">
+                <div class="titulo-izq">
+                  <span class="punto verde-fuerte"></span>
+                  <h4>Completadas</h4>
+                </div>
+                <span class="contador contador-verde">1</span>
+              </div>
+
+
+              <div class="tarjeta">
+                <div class="fila-superior">
+                  <div class="titulo-grupo">
+                    <span class="circulo-check completado">✓</span>
+                    <p class="titulo-tarea">Crear base de datos</p>
+                  </div>
+                </div>
+                <div class="fila-inferior">
+                  <span class="fecha">📅 Mié, 18 Mar</span>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </section>
 </body>
 </html>
