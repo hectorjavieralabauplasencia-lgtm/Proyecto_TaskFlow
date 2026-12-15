@@ -1,0 +1,196 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f4f5f7;
+}
+
+
+.cabecera {
+  background-color: white;
+  padding: 15px 30px; 
+  border-bottom: 1px solid #e0e0e0; 
+  
+  
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+
+.buscador {
+  background-color: #f4f5f7;
+  border: 1px solid #dcdcdc;
+  border-radius: 25px; 
+  padding: 8px 15px;
+  width: 300px; 
+  
+  display: flex;
+  align-items: center;
+  gap: 10px; 
+}
+
+.buscador input {
+  border: none; 
+  background: transparent; 
+  outline: none; 
+  width: 100%;
+  font-size: 14px;
+}
+
+
+.usuario-info {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.notificacion {
+  position: relative; 
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.punto-rojo {
+  position: absolute; 
+  top: 0;
+  right: 0;
+  width: 9px;
+  height: 9px;
+  background-color: red;
+  border-radius: 50%; 
+  border: 2px solid white;
+}
+
+.avatar {
+  background-color: #6b4ce6;
+  color: white;
+  font-weight: bold;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%; 
+  
+  
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.tablero {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+}
+
+.columna {
+  flex: 1;
+  padding: 14px;
+  border-radius: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-height: 360px;
+}
+
+.col-azul { background-color: #eef3fc; }
+.col-amarilla { background-color: #fdf8e7; }
+.col-verde { background-color: #ecf9f2; }
+
+.columna-titulo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 4px;
+}
+
+.titulo-izq {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.contador {
+  font-size: 12px;
+  font-weight: bold;
+  padding: 2px 8px;
+  border-radius: 12px;
+}
+
+.contador-azul { background-color: #dbeafe; color: #2563eb; }
+.contador-amarillo { background-color: #fef3c7; color: #d97706; }
+.contador-verde { background-color: #dcfce7; color: #16a34a; }
+
+/* Tarjetas */
+.tarjeta {
+  background-color: white;
+  border-radius: 10px;
+  padding: 14px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.03);
+}
+
+.fila-superior {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.titulo-grupo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.titulo-tarea {
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.menu-puntos {
+  color: #a0aec0;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.circulo-check {
+  width: 18px;
+  height: 18px;
+  border: 2px solid #cbd5e0;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 12px;
+  flex-shrink: 0;
+}
+
+.circulo-check.completado {
+  background-color: #48bb78;
+  border-color: #48bb78;
+  color: white;
+}
+
+.fila-inferior {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding-left: 28px;
+}
+
+.fecha {
+  font-size: 12px;
+  color: #718096;
+}
+
+.etiqueta {
+  font-size: 11px;
+  font-weight: bold;
+  padding: 3px 10px;
+  border-radius: 12px;
+}
+
+.etiqueta.azul { background-color: #dbeafe; color: #2563eb; }
+.etiqueta.morada { background-color: #ede9fe; color: #7c3aed; }
+.etiqueta.naranja { background-color: #fef3c7; color: #d97706; }
+.etiqueta.roja { background-color: #fee2e2; color: #dc2626; }
+.etiqueta.verde { background-color: #dcfce7; color: #16a34a; }
