@@ -1,0 +1,79 @@
+/* Quitamos los márgenes por defecto del navegador */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f4f5f7;
+}
+
+/* 1. LA CABECERA PRINCIPAL */
+.cabecera {
+  background-color: white;
+  padding: 15px 30px; /* Espacio interior (arriba/abajo e izquierda/derecha) */
+  border-bottom: 1px solid #e0e0e0; /* Línea gris fina abajo */
+  
+  /* Flexbox pone un elemento a la izquierda y otro a la derecha */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* 2. EL BUSCADOR */
+.buscador {
+  background-color: #f4f5f7;
+  border: 1px solid #dcdcdc;
+  border-radius: 25px; /* Bordes redondos */
+  padding: 8px 15px;
+  width: 300px; /* Ancho de la barra */
+  
+  display: flex;
+  align-items: center;
+  gap: 10px; /* Separación entre la lupa y el texto */
+}
+
+.buscador input {
+  border: none; /* Quitamos el borde feo del input */
+  background: transparent; /* Fondo transparente */
+  outline: none; /* Quitamos el borde azul al hacer clic */
+  width: 100%;
+  font-size: 14px;
+}
+
+/* 3. ZONA DERECHA (Campana y Círculo JD) */
+.usuario-info {
+  display: flex;
+  align-items: center;
+  gap: 20px; /* Espacio entre la campana y el círculo */
+}
+
+/* La campana y su punto rojo */
+.notificacion {
+  position: relative; /* Necesario para poder mover el punto rojo encima */
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.punto-rojo {
+  position: absolute; /* Lo colocamos libremente sobre la campana */
+  top: 0;
+  right: 0;
+  width: 9px;
+  height: 9px;
+  background-color: red;
+  border-radius: 50%; /* Lo hace un círculo perfecto */
+  border: 2px solid white;
+}
+
+/* El círculo morado con las letras JD */
+.avatar {
+  background-color: #6b4ce6;
+  color: white;
+  font-weight: bold;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%; /* Lo hace un círculo perfecto */
+  
+  /* Estas 3 líneas centran las letras "JD" justo en medio */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
