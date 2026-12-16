@@ -10,6 +10,15 @@ body {
   color: #2d3748;
 }
 
+body,
+.contenedor-app,
+.zona-principal,
+.panel-central,
+.columna,
+.widget {
+  min-width: 0;
+}
+
 .contenedor-app {
   display: flex;
   min-height: 100vh;
@@ -499,4 +508,210 @@ body {
 .widget-motivacion p {
   font-size: 12px;
   color: #92400e;
+}
+
+@media (max-width: 1180px) {
+  .sidebar {
+    width: 210px;
+  }
+
+  .contenido {
+    gap: 18px;
+    padding: 20px;
+  }
+
+  .panel-derecho {
+    width: 210px;
+  }
+
+  .formulario-tarea {
+    display: grid;
+    grid-template-columns: minmax(180px, 1fr) 150px 150px auto;
+  }
+}
+
+@media (max-width: 980px) {
+  .sidebar {
+    width: 180px;
+  }
+
+  .contenido {
+    flex-wrap: wrap;
+  }
+
+  .panel-central {
+    flex-basis: 100%;
+  }
+
+  .panel-derecho {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .formulario-tarea {
+    grid-template-columns: minmax(180px, 1fr) repeat(2, minmax(130px, 160px));
+  }
+
+  .btn-anadir {
+    grid-column: 1 / -1;
+  }
+
+  .tablero {
+    align-items: stretch;
+  }
+}
+
+@media (max-width: 760px) {
+  .contenedor-app {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+    min-height: auto;
+    padding: 12px 16px;
+  }
+
+  .sidebar > div:first-child {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .logo {
+    margin: 0;
+    padding: 0;
+  }
+
+  .logo h2 {
+    display: none;
+  }
+
+  .menu {
+    flex: 1;
+    flex-direction: row;
+    justify-content: flex-end;
+    gap: 4px;
+  }
+
+  .menu-item {
+    padding: 10px 8px;
+    gap: 0;
+  }
+
+  .menu-texto {
+    display: none;
+  }
+
+  .menu-icono {
+    font-size: 18px;
+  }
+
+  .sidebar-footer {
+    display: none;
+  }
+
+  .cabecera {
+    padding: 12px 16px;
+  }
+
+  .buscador {
+    width: min(320px, 70%);
+  }
+
+  .usuario-info {
+    gap: 12px;
+  }
+
+  .contenido {
+    padding: 16px;
+  }
+
+  .tablero {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .columna:last-child {
+    grid-column: 1 / -1;
+  }
+
+  .panel-derecho {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .widget-motivacion {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 560px) {
+  .cabecera {
+    gap: 10px;
+  }
+
+  .buscador {
+    flex: 1;
+    width: auto;
+  }
+
+  .notificacion {
+    display: none;
+  }
+
+  .contenido {
+    padding: 12px;
+  }
+
+  .banner {
+    padding: 18px;
+  }
+
+  .mano {
+    font-size: 28px;
+  }
+
+  .banner h1 {
+    font-size: 20px;
+  }
+
+  .avion {
+    display: none;
+  }
+
+  .caja-nueva-tarea {
+    padding: 16px;
+  }
+
+  .formulario-tarea {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .input-tarea,
+  .select-opcion,
+  .btn-anadir {
+    width: 100%;
+  }
+
+  .tablero {
+    grid-template-columns: 1fr;
+  }
+
+  .columna:last-child {
+    grid-column: auto;
+  }
+
+  .panel-derecho {
+    grid-template-columns: 1fr;
+  }
+
+  .widget-motivacion {
+    grid-column: auto;
+  }
+
+  .fila-inferior {
+    flex-wrap: wrap;
+  }
 }
