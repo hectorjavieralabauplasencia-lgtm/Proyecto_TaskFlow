@@ -526,7 +526,11 @@ body,
 
   .formulario-tarea {
     display: grid;
-    grid-template-columns: minmax(180px, 1fr) 150px 150px auto;
+    grid-template-columns: minmax(0, 1fr) repeat(2, minmax(130px, 160px));
+  }
+
+  .btn-anadir {
+    grid-column: 1 / -1;
   }
 }
 
