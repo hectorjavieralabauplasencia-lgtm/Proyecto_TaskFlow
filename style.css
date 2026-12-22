@@ -510,6 +510,12 @@ body,
   color: #92400e;
 }
 
+.input-tarea,
+.select-opcion {
+  width: 100%;
+  min-width: 0;
+}
+
 @media (max-width: 1180px) {
   .sidebar {
     width: 210px;
@@ -524,9 +530,17 @@ body,
     width: 210px;
   }
 
+  /* Formulario en grid: input ancho + 2 selects */
   .formulario-tarea {
     display: grid;
-    grid-template-columns: minmax(0, 1fr) repeat(2, minmax(130px, 160px));
+    grid-template-columns: minmax(0, 1fr) repeat(2, minmax(0, 200px));
+  }
+
+  /* Cada campo ocupa exactamente su columna */
+  .input-tarea,
+  .select-opcion {
+    width: 100%;
+    min-width: 0;
   }
 
   .btn-anadir {
@@ -534,6 +548,7 @@ body,
   }
 }
 
+/* ============ TABLET ============ */
 @media (max-width: 980px) {
   .sidebar {
     width: 180px;
@@ -553,12 +568,9 @@ body,
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 
+  /* minmax(0, ...) en vez de minmax(180px, ...) para que nada se salga */
   .formulario-tarea {
-    grid-template-columns: minmax(180px, 1fr) repeat(2, minmax(130px, 160px));
-  }
-
-  .btn-anadir {
-    grid-column: 1 / -1;
+    grid-template-columns: minmax(0, 1fr) repeat(2, minmax(0, 170px));
   }
 
   .tablero {
@@ -566,6 +578,7 @@ body,
   }
 }
 
+/* ============ MÓVIL GRANDE ============ */
 @media (max-width: 760px) {
   .contenedor-app {
     flex-direction: column;
@@ -632,6 +645,25 @@ body,
     padding: 16px;
   }
 
+  /* Formulario en una sola columna (antes solo a 560px) */
+  .formulario-tarea {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .input-tarea,
+  .select-opcion,
+  .btn-anadir {
+    flex: none;
+    width: 100%;
+  }
+
+  /* 16px evita el zoom automático de iPhone al tocar el campo */
+  .input-tarea,
+  .select-opcion {
+    font-size: 16px;
+  }
+
   .tablero {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -650,6 +682,7 @@ body,
   }
 }
 
+/* ============ MÓVIL PEQUEÑO ============ */
 @media (max-width: 560px) {
   .cabecera {
     gap: 10px;
@@ -686,17 +719,6 @@ body,
 
   .caja-nueva-tarea {
     padding: 16px;
-  }
-
-  .formulario-tarea {
-    display: flex;
-    flex-direction: column;
-  }
-
-  .input-tarea,
-  .select-opcion,
-  .btn-anadir {
-    width: 100%;
   }
 
   .tablero {
